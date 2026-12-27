@@ -34,13 +34,35 @@ export default async function CountyPage({ params }: Props) {
         <div className="mx-auto max-w-6xl px-6">
           <Breadcrumbs items={[{ label: county.name, href: `/county/${county.slug}` }]} />
           <p className="mt-10 text-sm font-bold uppercase tracking-[0.2em] text-yellow-500">County directory</p>
-          <h1 className="mt-4 text-4xl font-serif font-bold text-white md:text-6xl">{county.name} jail and bail information</h1>
+          <h1 className="mt-4 text-4xl font-serif font-bold text-white md:text-6xl">{county.slug === 'broward' ? 'Broward County bail bonds and next steps' : `${county.name} jail and bail information`}</h1>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-slate-400">Use the official county resource to verify custody, charges, bond status, and current facility procedures. Bond Florida does not control or guarantee release.</p>
         </div>
       </section>
       <section className="py-16">
         <div className="mx-auto grid max-w-6xl gap-10 px-6 lg:grid-cols-3">
           <div className="space-y-8 lg:col-span-2">
+            {county.slug === 'broward' && <section className="rounded-xl border border-slate-800 bg-slate-900/50 p-8" aria-labelledby="broward-assistance">
+              <h2 id="broward-assistance" className="text-2xl font-serif font-bold text-white">Need help with a Broward County bail bond?</h2>
+              <p className="mt-4 leading-relaxed text-slate-300">Start by checking the current custody record, then gather the details needed to discuss assistance. Whether the arrest happened in Fort Lauderdale, Hollywood, or Pompano Beach, verify where the person is currently held before making arrangements.</p>
+              <h3 className="mt-6 text-xl font-bold text-white">Before contacting a bondsman</h3>
+              <ul className="mt-4 list-disc space-y-3 pl-6 text-slate-300">
+                <li>Have the person&apos;s full name and arrest or booking number, if available.</li>
+                <li>Check the listed charges, bond information, and current facility in the official BSO arrest search.</li>
+                <li>Keep your callback number ready and explain what you have already confirmed.</li>
+                <li>Ask the licensed agent to explain eligibility, paperwork, premium, collateral, and your responsibilities before signing.</li>
+              </ul>
+              <Link href="/contact" className="mt-7 inline-flex rounded-lg bg-yellow-500 px-5 py-3 font-bold text-slate-950">Request Broward bail assistance</Link>
+              <p className="mt-3 text-sm text-slate-400">Send a request to discuss the next steps. Court orders and detention procedures determine eligibility and release timing.</p>
+              <h3 className="mt-8 text-xl font-bold text-white">Where to check charges and bond information</h3>
+              <p className="mt-4 leading-relaxed text-slate-300">BSO directs families to its arrest search for charge and bond information. Open the arrest number for additional booking details. For questions about the record, use BSO&apos;s detention information resources; a private assistance request does not replace confirmation with the agency.</p>
+              <a href="https://www.sheriff.org/DOD/faq" className="mt-3 inline-block text-yellow-500 underline" target="_blank" rel="noopener noreferrer">BSO detention questions and official contact information</a>
+              <h3 className="mt-8 text-xl font-bold text-white">Confirm the facility before traveling</h3>
+              <p className="mt-4 leading-relaxed text-slate-300">BSO explains that housing assignments depend on detention criteria rather than proximity to home. Do not assume that the arrest location tells you where someone is housed. Confirm the current facility and any pickup instructions directly.</p>
+              <Link href="/jail/broward-county-main-jail" className="mt-3 inline-block text-yellow-500 underline">Broward Main Jail address, inmate search, and facility guide</Link>
+              <h3 className="mt-8 text-xl font-bold text-white">What should I ask about costs?</h3>
+              <p className="mt-4 leading-relaxed text-slate-300">Request written terms covering the premium, any collateral, payment obligations, and the responsibilities of the person signing. Verify the agent through the Florida license search below. A quoted payment does not establish when the facility will finish processing.</p>
+              <p className="mt-6 text-sm text-slate-400">Sources: BSO Arrest Search and Department of Detention frequently asked questions, linked on this page.</p>
+            </section>}
             <div className="rounded-xl border border-slate-800 bg-slate-900/50 p-8">
               <h2 className="text-2xl font-serif font-bold text-white">Primary detention contact</h2>
               <dl className="mt-6 space-y-5 text-slate-400">
