@@ -96,7 +96,8 @@ export default function WestPalmBeachGuide() {
       <section className="rounded-xl border border-yellow-500/30 bg-slate-900 p-8 text-center" aria-labelledby="wpb-help">
         <h2 id="wpb-help" className="text-2xl font-serif font-bold text-white">Need help with a West Palm Beach custody or bond question?</h2>
         <p className="mx-auto mt-4 max-w-3xl leading-relaxed text-slate-400">Have the full name, booking number, facility, charges, and displayed bond status ready. Bond Florida can help organize the request and arrange contact with a professional who may be able to assist.</p>
-        <Link className="mt-6 inline-flex rounded-lg bg-yellow-500 px-6 py-3 font-bold text-slate-950 hover:bg-yellow-400" href="/contact">Request assistance</Link>
+        <Link className="mt-6 inline-flex rounded-lg bg-yellow-500 px-6 py-3 font-bold text-slate-950 hover:bg-yellow-400" href="/contact">Request West Palm Beach bail assistance</Link>
+        <p className="mx-auto mt-4 max-w-3xl text-sm text-slate-400">If the record shows no bond amount or lists a hold, confirm the status with PBSO or the court. You can still request a conversation about the next steps.</p>
       </section>
 
       <p className="text-sm leading-relaxed text-slate-500">
